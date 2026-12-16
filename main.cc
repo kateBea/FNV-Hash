@@ -11,7 +11,7 @@ constexpr auto Fnva64( std::string_view str ) -> std::uint64_t {
 
     std::uint64_t hash{ kFnvOffsetBasis };
     for (char c : str ) {
-        hash ^= static_cast<uint8_t>(c);
+        hash ^= static_cast<std::uint8_t>(c);
         hash *= kFnvPrime64;
     }
 
